@@ -1,0 +1,7 @@
+# Lưu ý quan trọng:
+# - Phần thuật toán lõi (core/) và kiểm chứng CLI (main.py) chạy 100% bằng Python chuẩn
+# - Các thư viện dưới đây chỉ dùng cho giao diện trực quan hóa (app.py) và kiểm thử chéo (verify_with_scipy.py).
+streamlit>=1.51.0
+plotly>=5.22.0
+pandas>=2.0.0
+scipy>=1.11.0
